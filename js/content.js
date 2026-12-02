@@ -22,7 +22,10 @@ const DAYS = [
       "No sé qué nos tenga preparado el tiempo,\nni cuántas vueltas dará el destino,\npero hay algo que tengo muy claro\nqué bonito fue encontrarte en mi camino."
     ], signature:"Fran." },
   { day:2, type:"gallery", title:"Recuerdos",
-    images:[{src:"assets/img/img3.jpeg",caption:"La primera foto que te envie jeje"},{src:"assets/img/img2.jpeg",caption:"Y una cartita del dia de la novia"}] },
+    images:[
+      {src:"assets/img/WhatsApp%20Image%202026-12-02%20at%2006.52.43.jpeg", caption:"La primera foto que te envie jeje"},
+      {src:"assets/img/WhatsApp%20Image%202026-12-02%20at%2006.43.20.jpeg", caption:"Y una cartita del dia de la novia"}
+    ] },
   { day:3, type:"music", title:"Esta canción sos vos", song:"Nombre de la canción", artist:"Artista",
     src:"assets/music/cancion.mp3", note:"Cada vez que suena me acuerdo de vos." },
   { day:4, type:"video", title:"Un mensaje en movimiento", youtube:"", src:"assets/video.mp4", note:"Poné un ID de YouTube o un archivo mp4." },
