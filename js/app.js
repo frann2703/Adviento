@@ -22,7 +22,7 @@ const P=a=>[].concat(a||[]).map(t=>`<p>${t}</p>`).join('');
 const T={
  letter:c=>`<div class="paper">${P(c.text)}<p class="sign">${c.signature||''}</p></div>`,
  gallery:c=>`<div class="gal">${(c.images||[]).map(i=>`<figure><img src="${i.src}" alt="${i.caption||''}" loading="lazy"><figcaption>${i.caption||''}</figcaption></figure>`).join('')}</div>`,
- music:c=>`<p class="big">${c.song}<small>${c.artist||''}</small></p>${c.embed?`<iframe src="${c.embed}" allow="autoplay;encrypted-media"></iframe>`:`<audio controls src="${c.src}"></audio>`}${P(c.note)}`,
+ music:c=>`<p class="big">${c.song}<small>${c.artist||''}</small></p>${c.embed?`<iframe src="${c.embed}" allow="autoplay;encrypted-media"></iframe>`:`<audio controls autoplay preload="auto" src="${c.src}"></audio>`}${P(c.note)}`,
  video:c=>(c.youtube?`<iframe src="https://www.youtube.com/embed/${c.youtube}" allowfullscreen></iframe>`:`<video controls playsinline src="${c.src}"></video>`)+P(c.note),
  memory:c=>`<p class="date">${c.date||''}</p>${P(c.text)}${(c.images||[]).map(s=>`<img src="${s}" alt="" style="width:100%;border-radius:4px">`).join('')}`,
  quote:c=>`<p class="big">“${c.text}”<small>${c.author||''}</small></p>`,
@@ -34,7 +34,9 @@ let burst=0;
 function show(d){const c=DAYS.find(x=>x.day===d)||{type:'quote',title:`Día ${d}`,text:'Esta sorpresa todavía se está preparando…'};
   let h=`<h2>${c.title||''}</h2>`+(T[c.type]||T.quote)(c);
   if(d===24)h+=`<div class="finale"><h3>${CONFIG.finale.title}</h3>${P(CONFIG.finale.text)}<p class="sign">${CONFIG.finale.signature}</p></div>`;
-  $('#content').innerHTML=h;$('#modal').hidden=false;$('#modal').scrollTop=0;document.body.style.overflow='hidden';seen.add(d);if(d===24)burst=160}
+  $('#content').innerHTML=h;$('#modal').hidden=false;$('#modal').scrollTop=0;document.body.style.overflow='hidden';seen.add(d);if(d===24)burst=160;
+  const audio=$('#content audio');
+  if(audio)audio.play().catch(()=>{})}
 $('#back').onclick=()=>{$('#modal').hidden=true;document.body.style.overflow='';document.querySelectorAll('audio,video').forEach(m=>m.pause())};
 addEventListener('keydown',e=>e.key==='Escape'&&$('#back').click());
 
