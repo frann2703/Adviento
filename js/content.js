@@ -26,8 +26,8 @@ const DAYS = [
       {src:"assets/img/WhatsApp%20Image%202026-12-02%20at%2006.52.43.jpeg", caption:"La primera foto que te envie jeje"},
       {src:"assets/img/WhatsApp%20Image%202026-12-02%20at%2006.43.20.jpeg", caption:"Y una cartita del dia de la novia"}
     ] },
-  { day:3, type:"music", title:"Esta canción sos vos", song:"Nombre de la canción", artist:"Artista",
-    src:"assets/music/cancion.mp3", note:"Cada vez que suena me acuerdo de vos." },
+  { day:3, type:"music", title:"Te dedico esta cancion", song:" Loco (Tu Forma De Ser)", artist:"Los autenticos Decadentes",
+    src:"assets/music/loco-tu-forma-de-ser-official-audio.mp3", note:"Te dedico esta cancion porque tu forma de ser me volvio loco, lo que vos lo ves como un problema o redflag, a mi me encanta y me hace enamorarme mucho mas de vos." },
   { day:4, type:"video", title:"Un mensaje en movimiento", youtube:"", src:"assets/video.mp4", note:"Poné un ID de YouTube o un archivo mp4." },
   { day:5, type:"memory", title:"Aquella tarde", date:"14 de marzo de 2023",
     text:"Contá acá una anécdota. Lo que sentiste, lo que dijimos, lo que nunca voy a olvidar." },
